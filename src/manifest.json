@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "素译",
+  "version": "1.4.0",
+  "options_page": "options.html",
+  "description": "一键原地翻译网页、阅读 PDF 译文、同步翻译视频字幕。",
+  "minimum_chrome_version": "140",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "commands": {
+    "toggle-page": {
+      "suggested_key": {"default":"Alt+A"},
+      "description": "翻译网页 / 恢复原文"
+    }
+  },
+  "host_permissions": ["https://*/*", "http://*/*"],
+  "content_scripts": [{"matches":["https://*/*","http://*/*"],"js":["hover.js"],"run_at":"document_start"}],
+  "optional_host_permissions": ["file:///*"],
+  "action": {"default_title":"素译", "default_popup":"popup.html"},
+  "icons": {"16":"16.png", "32":"32.png", "48":"48.png", "128":"128.png"},
+  "background": {"service_worker":"worker.js", "type":"module"},
+  "content_security_policy": {"extension_pages":"script-src 'self' 'wasm-unsafe-eval'; object-src 'none'; base-uri 'none'"}
+}

@@ -1,0 +1,12 @@
+body{background:#f1f5f4}header{position:sticky;top:0;background:white;z-index:2;border-bottom:1px solid var(--edge);padding:12px 4vw}header span{color:#637572}
+section{background:white;border-radius:20px;margin:14vh auto 20px;width:min(90%,560px);text-align:center;padding:36px;border:1px solid var(--edge)}
+h1{font-size:24px;margin:0}p{margin:8px 0 24px;color:#51645f}form{display:flex;gap:8px;margin-bottom:12px}input{flex:1;min-width:0}section>button{width:100%}
+main{margin:0 auto;width:calc(100% - 32px);overflow-anchor:none}
+article{margin:16px auto;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;position:relative}
+main[data-view=both] article{grid-template-columns:repeat(2,minmax(0,1fr))}
+article>div{aspect-ratio:var(--ratio);position:relative;overflow:hidden;background:white;box-shadow:0 2px 9px #19353519}
+main[data-view=original] .translated,main[data-view=translated] .original{display:none}
+article canvas,article svg{position:absolute;inset:0;width:100%;height:100%;stroke:none;fill:initial}
+article small{position:absolute;top:10px;right:10px;border-radius:8px;background:#eff9f7f5;color:var(--mint);padding:6px 12px;max-width:90%}small:empty{display:none}small button{display:inline-flex;margin-left:10px}
+header{flex-wrap:wrap;padding:9px 16px}header select{margin:0;max-width:34vw}#channel{margin-left:auto}#message:not(:empty){display:block;text-align:center;padding:14px;color:var(--mint)}
+@media(max-width:720px){section{padding:22px}header{gap:6px}header span{display:none}main{width:100%}header button{padding:6px 9px}}

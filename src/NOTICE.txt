@@ -1,0 +1,19 @@
+PlainTranslate / 素译 — MPL-2.0. The editable extension source is included in this package.
+Source, build scripts and license: https://github.com/Smoaflie/PlainTranslate
+
+This independent project was made with AI. AI generated code, tests and documentation
+from human requirements and feedback. Third-party work remains under its own licenses.
+No upstream project or translation provider sponsors or endorses this extension.
+The software is provided as is, subject to the warranty and liability provisions in
+sections 6 and 7 of the MPL-2.0. Translations may be inaccurate. Text is sent to the
+selected provider, whose terms and fees may apply.
+
+Upstream code and modifications:
+page.js and bridge.js adapt the text-node exclusion rules, restoration and background messaging from
+https://github.com/immersive-translate/old-immersive-translate/blob/6df13da22664bea2f51efe5db64c63aca59c4e79/src/contentScript/pageTranslator.js
+by its original contributors. Modifications: on-demand MV3 injection, visibility and mutation processing, inline grouping and configurable providers, no account or promotional UI. See LICENSE.
+inline.js extracts HTML encoding, Google request helpers and indexed response decoding from
+https://github.com/immersive-translate/old-immersive-translate/blob/6df13da22664bea2f51efe5db64c63aca59c4e79/src/background/translationService.js
+(MPL-2.0), adapted to ES modules and the local translation queue.
+
+vendor/: Mozilla PDF.js 6.5.438 (pdfjs-dist, Apache-2.0). See vendor/LICENSE and the bundled resource-specific license files. No affiliation with the upstream projects.

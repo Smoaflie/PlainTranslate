@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>素译 · PDF</title><link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="pdf.css"></head>
+<body><header><img src="48.png" width="32" alt=""><strong>素译</strong><span>PDF</span>
+<select id="channel" aria-label="翻译渠道"></select><select id="lang" aria-label="翻译为"></select>
+<select id="view" aria-label="阅读模式" hidden><option value="both">双栏对照</option><option value="original">只看原文</option><option value="translated">只看译文</option></select>
+<button id="open">打开文件</button>
+<input type="file" accept="application/pdf,.pdf" hidden id="file"></header>
+<section id="start"><h1>翻译 PDF</h1><p>打开本地文件，或输入在线 PDF 地址</p>
+<form id="remote"><input id="url" type="url" placeholder="https://…" aria-label="在线 PDF 地址" required><button class="primary">打开并翻译</button></form>
+<button id="choose">选择本地 PDF</button><footer>在本机解析文件，只将阅读页的文字发送至所选渠道</footer></section>
+<output id="message" role="status"></output><main id="pages"></main>
+<script src="language.js"></script><script src="bridge.js"></script><script type="module" src="pdf.js"></script></body></html>

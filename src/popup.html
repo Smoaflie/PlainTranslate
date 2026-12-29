@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>素译</title><link rel="stylesheet" href="ui.css"></head>
+<body class="popup">
+<header><img width="32" src="48.png" alt=""><strong>素译</strong><select id="lang" aria-label="翻译为"></select></header>
+<div class="tools"><select id="channel" aria-label="翻译渠道"></select><button id="settings">设置</button></div>
+<button class="primary" id="page" disabled><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>翻译网页</span><kbd id="shortcut"></kbd></button>
+<button id="pdf"><svg viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H5V2zM14 2v6h5M9 12h6M9 16h4"/></svg><span>翻译 PDF</span></button>
+<button id="captions" disabled><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M6 12h2m4 0h6M6 16h6m4 0h2"/></svg><span>翻译视频字幕</span></button>
+<output id="status" role="status"></output>
+<footer>仅将待译文字发送到所选渠道</footer>
+<script src="language.js"></script><script type="module" src="popup.js"></script></body></html>

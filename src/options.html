@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>素译 · 设置</title><link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="options.css"></head>
+<body><main><header><img src="48.png" width="36" alt=""><strong>素译</strong> / 设置<select id="lang" aria-label="目标语言"></select></header>
+<section><h2>翻译渠道</h2><p>网页、PDF 与字幕共用所选渠道。切换后重新翻译即可生效。</p>
+<div class="row"><select id="channel" aria-label="当前渠道"></select><button id="edit">编辑</button><button id="add" class="primary">添加渠道</button></div>
+<form id="editor" hidden autocomplete="off">
+<label>接口模板<select id="preset"><option value="deepseek">DeepSeek</option><option value="custom">自定义 · OpenAI 兼容</option></select></label>
+<label>渠道名称<input required id="name" maxlength="42"></label>
+<label>API 地址<input type="url" required id="url" placeholder="https://api.example.com/v1"></label>
+<small>填 Base URL 或完整的 /chat/completions 地址。请核对域名，密钥仅发送到此接口。</small>
+<label>模型 ID<input required id="model" placeholder="填写服务商提供的模型 ID"></label>
+<label>API Key<input type="password" id="key" autocomplete="new-password" placeholder="本地模型可留空"></label>
+<p>密钥仅存于此浏览器的扩展本地存储，未加密，不同步。模型服务可能按用量收费。</p>
+<div class="row"><button id="remove" type="button">删除</button><button id="cancel" type="button">取消</button><button class="primary">保存并使用</button></div></form>
+<output role="status" id="note"></output></section>
+<section><div class="row"><h2>网站访问权限</h2><button id="sites">管理网站访问权限 ↗</button></div>
+<p>默认允许访问所有普通网站。可在浏览器中改为仅点击时或仅限指定网站。授权不会自动翻译网页。</p></section>
+<section><h2>翻译 / 恢复原文</h2><div class="row">浏览器快捷键 <kbd id="shortcut"></kbd><button id="configure">配置快捷键 ↗</button></div>
+<p>安装后即可按 Alt+A 翻译整页，再按一次恢复原文。需要换键时再配置。</p>
+<p>只翻译一段：将鼠标停在文字上，单独轻按 <kbd>Ctrl</kbd>。再按一次切回该段原文。</p>
+<label class="check"><input type="checkbox" id="fallback">启用网页内 Alt+A 备用键</label>
+<small>默认开启，仅在已授权的网页生效。改绑浏览器快捷键后以新键为准。切换备用键后请刷新网页。</small>
+<output role="status" id="feedback"></output></section></main>
+<script src="language.js"></script><script type="module" src="options.js"></script></body></html>

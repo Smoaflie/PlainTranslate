@@ -1,0 +1,9 @@
+{
+  "name": "plain-translate",
+  "version": "1.4.0",
+  "private": true,
+  "license": "MPL-2.0",
+  "type": "module",
+  "scripts": {"build":"node build.mjs", "test":"node --test tests/*.test.js"},
+  "devDependencies": {"pdfjs-dist":"6.5.438", "jsdom":"26.1.0", "fflate":"0.8.2"}
+}
